@@ -1,0 +1,154 @@
+.wrapper {
+    max-width: 1250px;
+    margin: 40px auto;
+    padding: 0 15px;
+    font-family: 'Quicksand', sans-serif;
+  }
+  
+  .heading {
+    font-size: 32px;
+    color: #253D4E;
+    margin-bottom: 30px;
+    font-weight: 700;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+  }
+  
+  .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .imageBox {
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1; 
+  }
+  
+  .timer {
+    display: flex;
+    gap: 8px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  
+  .timeUnit {
+    background: white;
+    padding: 8px;
+    border-radius: 8px;
+    min-width: 48px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  .timeUnit span {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: #3BB77E;
+  }
+  
+  .details {
+    background: white;
+    margin: -60px 15px 20px 15px; 
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    position: relative;
+    z-index: 10; 
+  }
+  
+  .title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #253D4E;
+    height: 40px;
+    line-height: 1.3;
+    overflow: hidden;
+    margin-bottom: 5px;
+  }
+  
+  .brand {
+    font-size: 13px;
+    color: #ADADAD;
+    margin-bottom: 15px;
+  }
+  
+  .brand span {
+    color: #3BB77E;
+  }
+  
+  .priceRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .newPrice {
+    font-size: 18px;
+    font-weight: 700;
+    color: #3BB77E;
+  }
+  
+  .oldPrice {
+    font-size: 14px;
+    color: #ADADAD;
+    text-decoration: line-through;
+    margin-left: 5px;
+  }
+  
+  .addBtn {
+    background: #DEF9EC;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    color: #3BB77E;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .addBtn:hover {
+    background: #3BB77E;
+    color: white;
+  }
+  
+  
+  @media (max-width: 1200px) {
+    .grid {
+      grid-template-columns: repeat(3, 1fr); 
+    }
+  }
+  
+  @media (max-width: 992px) {
+    .grid {
+      grid-template-columns: repeat(2, 1fr); 
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .grid {
+      grid-template-columns: 1fr;
+      gap: 50px; 
+    }
+    
+    .imageBox {
+      height: 300px;
+    }
+  
+    .details {
+      margin: -50px 10px 0 10px;
+    }
+  }

@@ -1,0 +1,134 @@
+.topbar {
+    width: 100%;
+    background-color: #f5f5f5;
+    font-size: 13px;
+    color: #666;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px;
+  }
+  
+  .left {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .left a {
+    text-decoration: none;
+    color: #666;
+    transition: 0.3s;
+  }
+  
+  .left a:hover {
+    color: #000;
+  }
+  
+  .center {
+    color: #28a745;
+    font-weight: 500;
+  }
+  
+  .right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .phone {
+    color: #28a745;
+    font-weight: 500;
+  }
+  
+  .select {
+    border: none;
+    background: transparent;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  /* NAVBAR */
+.navbar {
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 15px;
+  }
+  
+  /* TOP */
+  .navTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #3bb77e;
+  }
+  
+  .searchBox {
+    flex: 1;
+    display: flex;
+    max-width: 500px;
+  }
+  
+  .searchBox input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #3bb77e;
+    border-right: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+  }
+  
+  .searchBox button {
+    background: #3bb77e;
+    color: #fff;
+    border: none;
+    padding: 0 20px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+  }
+  
+  .actions {
+    display: flex;
+    gap: 15px;
+    font-size: 14px;
+  }
+  
+  /* BOTTOM */
+  .navBottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  
+  .categoryBtn {
+    background: #3bb77e;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .menu a {
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .menu a:hover {
+    color: #3bb77e;
+  }

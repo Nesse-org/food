@@ -1,0 +1,248 @@
+.container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 15px;
+    font-family: 'Quicksand', sans-serif; /* Shriftlar rasmdagiga o'xshashi uchun */
+  }
+  
+  /* Header stili */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  .mainTitle {
+    font-size: 32px;
+    color: #253D4E;
+    font-weight: 700;
+    margin: 0;
+  }
+  
+  .headerRight {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .arrows {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .arrowBtn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: #F2F3F4;
+    cursor: pointer;
+    color: #7E7E7E;
+    font-size: 18px;
+    transition: all 0.2s;
+  }
+  
+  .arrowBtn:hover {
+    background-color: #3BB77E;
+    color: white;
+  }
+  
+  .categoryTabs {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .categoryTabs li {
+    font-size: 14px;
+    color: #253D4E;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  
+  .categoryTabs li:hover {
+    color: #3BB77E;
+  }
+  
+  .categoryTabs .activeTab {
+    color: #3BB77E;
+  }
+  
+  /* Asosiy kontent stili */
+  .mainContent {
+    display: flex;
+    gap: 20px;
+  }
+  
+  /* Chap banner stili */
+  .leftBanner {
+    flex: 0 0 270px;
+    background-image: url('/banner-daily-bestsells.png'); /* O'zingizda bor rasmga almashtiring */
+    background-color: #E2F0E6; /* Rasm yuklanmaganda ko'rinadigan rang */
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    padding: 40px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  
+  .leftBanner h3 {
+    font-size: 28px;
+    color: #253D4E;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 30px 0;
+  }
+  
+  .bannerBtn {
+    background-color: #3BB77E;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .bannerBtn:hover {
+    background-color: #29A56C;
+  }
+  
+  /* Slider stili */
+  .carouselContainer {
+    flex: 1;
+    overflow: hidden; /* Ekranga sig'maganlarini yashirish */
+  }
+  
+  .gridTrack {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease-in-out; /* Silliq surilish */
+  }
+  
+  /* Karta stili */
+  .card {
+    flex: 0 0 290px; /* Qat'iy kenglik (Gap bilan 310px bo'ladi) */
+    border: 1px solid #ECECEC;
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Badglar */
+  .badge {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: white;
+    padding: 4px 15px;
+    font-size: 12px;
+    border-radius: 15px 0 20px 0;
+    z-index: 1;
+  }
+  
+  /* Ikkinchi (8%) taglar uchun qo'shimcha klasslar */
+  .card > .badge:nth-of-type(2) {
+    top: 0;
+    right: 0;
+    left: auto;
+    border-radius: 0 15px 0 20px;
+  }
+  
+  .badgeRed { background-color: #FD6E6E; }
+  .badgeGreen { background-color: #3BB77E; }
+  
+  .imgWrapper {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+  
+  .imgWrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+  
+  .category { font-size: 12px; color: #ADADAD; margin: 0; }
+  .name { font-size: 16px; color: #253D4E; font-weight: 700; margin: 8px 0; min-height: 40px; }
+  
+  .rating { color: #FDC040; font-size: 14px; }
+  .ratingCount { color: #ADADAD; font-size: 12px; margin-left: 5px; }
+  
+  .priceRow { margin: 15px 0 5px; }
+  .currentPrice { font-size: 18px; font-weight: 700; color: #3BB77E; }
+  .oldPrice { font-size: 14px; color: #ADADAD; text-decoration: line-through; margin-left: 10px; }
+  
+  /* Progress bar stili */
+  .progressContainer {
+    margin-top: 15px;
+  }
+  
+  .progressBar {
+    height: 6px;
+    background-color: #F2F3F4;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  
+  .progressFill {
+    height: 100%;
+    background-color: #3BB77E;
+    border-radius: 5px;
+  }
+  
+  .progressText {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #253D4E;
+    margin-top: 6px;
+  }
+  
+  /* Add to cart tugmasi */
+  .addBtn {
+    width: 100%;
+    background-color: #3BB77E;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.2s;
+    margin-top: auto;
+  }
+  
+  .addBtn:hover {
+    background-color: #29A56C;
+  }
+  
+  /* --- Media Queries (Telefon versiya) --- */
+  @media (max-width: 992px) {
+    .mainContent {
+      flex-direction: column;
+    }
+    .leftBanner {
+      flex: none;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+  }

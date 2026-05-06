@@ -1,0 +1,101 @@
+.container {
+    width: 100%;
+    max-width: 1200px; /* Kartalar konteyneri bilan bir xil bo'lsin */
+    margin: 40px auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+  }
+  
+  .bannerWrapper {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+  }
+  
+  .bannerCard {
+    flex: 1;
+    min-height: 250px;
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+  
+  .bannerCard:hover {
+    transform: translateY(-5px);
+  }
+  
+  .textContent {
+    width: 60%;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  
+  .title {
+    font-size: 24px;
+    color: #253D4E;
+    font-weight: 700;
+    margin-bottom: 25px;
+    line-height: 1.2;
+    font-family: 'Quicksand', sans-serif;
+  }
+  
+  .shopBtn {
+    background-color: #3BB77E;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s;
+  }
+  
+  .shopBtn:hover {
+    background-color: #29A56C;
+  }
+  
+  .imageBox {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 50%;
+    height: 80%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+  }
+  
+  .imageBox img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+  
+  /* --- Responsive (Mobil versiya) --- */
+  @media (max-width: 992px) {
+    .bannerWrapper {
+      flex-direction: column; /* Tablet va telefonda ustma-ust tushadi */
+    }
+    
+    .bannerCard {
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .title {
+      font-size: 20px;
+    }
+    .bannerCard {
+      padding: 25px;
+    }
+  }
